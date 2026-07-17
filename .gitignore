@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (credenciales sensibles)
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cobertura / tests
+coverage/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
